@@ -1,0 +1,54 @@
+============================================================
+ EL PUBLISHING — GITHUB DEPLOYMENT BUNDLE
+ Many Voices · One Storm
+============================================================
+
+Inside this zip are THREE folders. Each folder = ONE GitHub
+repository. Do not upload the folders themselves — upload the
+FILES INSIDE each folder to its matching repo.
+
+------------------------------------------------------------
+ FOLDER: EnglishLearnerResourceCatalog
+ REPO:   github.com/RADAN55/EnglishLearnerResourceCatalog
+ LIVE:   radan55.github.io/EnglishLearnerResourceCatalog/
+ The hub page that links to everything else.
+   index.html   README.md   .nojekyll
+------------------------------------------------------------
+ FOLDER: elpa21
+ REPO:   github.com/radan55/elpa21
+ LIVE:   radan55.github.io/elpa21/
+ Landing page + the two practice modules, flat (no subfolders).
+   index.html  (landing)
+   k12.html    (K–12 practice, all six bands)
+   hs.html     (9–12 form, full 116-point blueprint)
+   .nojekyll
+------------------------------------------------------------
+ FOLDER: el-pd
+ REPO:   github.com/radan55/el-pd
+ LIVE:   radan55.github.io/el-pd/
+ The teacher PD module.
+   index.html   .nojekyll
+------------------------------------------------------------
+
+ NOTE: The Growth Manual (radan55.github.io/elpa21growthmanual)
+ and the practice site at radan55.github.io/elpa21practice-
+ are already deployed from your own repos and are NOT included
+ here — nothing to re-upload for those.
+
+HOW TO DEPLOY EACH REPO
+------------------------------------------------------------
+ 1. Create the repo (Public) on github.com, or open the
+    existing one.
+ 2. Add file -> Upload files -> drag in the FILES from that
+    folder (not the folder). Commit.
+ 3. Settings -> Pages -> Branch: main, folder: / (root) -> Save.
+ 4. Wait ~1 minute, then open the LIVE url above.
+
+ The page only renders at the github.io url once Pages is on.
+ Clicking a file inside the repo shows source code — that's
+ normal, not an error.
+
+ .nojekyll is a hidden file. If an upload tool skips it and the
+ page looks broken, recreate it: Add file -> Create new file,
+ name it exactly  .nojekyll  , leave it empty, commit.
+============================================================
